@@ -124,7 +124,8 @@ uintptr_t locate(const resolver::ModRange& r, const char* name, const char* patt
 
     // 多命中：优先离参考点最近的，其次优先 .pdata 函数入口
     uintptr_t best = 0;
-    long long bestScore = -1;
+    bool hasBest = false;
+    long long bestScore = 0;
     for (uintptr_t h : hits) {
         long long score = 0;
         if (preferNear) {
@@ -132,7 +133,7 @@ uintptr_t locate(const resolver::ModRange& r, const char* name, const char* patt
             score = -(d < 0 ? -d : d);
         }
         if (is_func_start(r, h)) score += 1;
-        if (score > bestScore) { bestScore = score; best = h; }
+        if (!hasBest || score > bestScore) { hasBest = true; bestScore = score; best = h; }
     }
     uu_log("sig %s: %zu hits, picked 0x%llX", name, hits.size(), (unsigned long long)best);
     return best;
