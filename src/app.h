@@ -6,7 +6,7 @@
 #define UURE_VERSION     "1.5.7"
 #define UURE_VERSION_W   L"1.5.7"
 #define UURE_VERSION_RC  1,5,7,0
-#define UURE_GITHUB      "https://github.com/MiaM1ku/uu-enhance"
-#define UURE_GITHUB_W    L"https://github.com/MiaM1ku/uu-enhance"
+#define UURE_GITHUB      "https://github.com/echoofyore/uu-enhance"
+#define UURE_GITHUB_W    L"https://github.com/echoofyore/uu-enhance"
 
 #endif
