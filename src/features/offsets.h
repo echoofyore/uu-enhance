@@ -76,6 +76,8 @@ struct VerSet {
 };
 
 inline const VerSet kVer[] = {
+    // GameViewer 4.53.0.8416  SizeOfImage=0x4DA5000
+    { L"4.53.0.8416", 0x2F6F90, 0x3004FD, 0x3004FD, 0x42DBF0, 0x69, 0x6a, 0x8c, 0, 0x8d, 0xd8, 12, 0x72C5C0, 0xB7EF80, 0x4DA5000 },
     // GameViewer 4.52.2.7990  SizeOfImage=0x4DAE000
     { L"4.52.2.7990", 0x2F85F0, 0x301B5D, 0x301B5D, 0x42C790, 0x69, 0x6a, 0x8c, 0, 0x8d, 0xd8, 12, 0x72A560, 0xB7BA30, 0x4DAE000 },
     // GameViewer 4.50.0.6652  SizeOfImage=0x4C1C000
@@ -133,6 +135,11 @@ struct EntSet {
 };
 
 inline const EntSet kEnt[] = {
+    // GameViewer 4.53.0.8416  SizeOfImage=0x4DA5000
+    { L"4.53.0.8416",
+      0x9549B0, 0x953D20, 0x953D00, 0x9553E0, 0x955400,
+      0x1183530, 0x1183830, 0x11825F0, 0xD4D3A0, 0x1184810, 0x1182D30,
+      0x4DA5000 },
     // GameViewer 4.52.2.7990  SizeOfImage=0x4DAE000
     { L"4.52.2.7990",
       0x9517E0, 0x950B50, 0x950B30, 0x952210, 0x952230,
